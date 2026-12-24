@@ -10,6 +10,7 @@ int main() {
     return 0;
 }
 /** 
+Execution Result:
 Enter an integer and a floating-point number: 5 1.23
 Integer: 5
 Double: 0.000000
